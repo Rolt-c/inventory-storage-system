@@ -1,0 +1,19 @@
+# Visual Studio / .NET build output
+bin/
+obj/
+.vs/
+packages/
+*.user
+*.suo
+*.cache
+TestResults/
+
+# Publish profiles can contain hosting usernames/passwords
+**/App_Data/PublishProfiles/
+*.pubxml
+*.pubxml.user
+
+# Database backups
+*.bak
+*.mdf
+*.ldf
